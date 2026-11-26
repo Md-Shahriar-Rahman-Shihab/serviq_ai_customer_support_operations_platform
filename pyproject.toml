@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "serviq"
+version = "0.1.0a1"
+description = "SERVIQ — AI-Powered Support Operations Platform (Phase 01.0 Foundation)"
+requires-python = ">=3.11"
+dependencies = [
+    "Werkzeug>=3.1.0,<4.0.0",
+    "pydantic>=2.13.0,<3.0.0",
+    "python-dotenv>=1.2.0,<2.0.0",
+    "jsonschema>=4.26.0,<5.0.0",
+]
+
+[project.scripts]
+serviq = "serviq.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

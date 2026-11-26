@@ -1,0 +1,35 @@
+# SERVIQ Phase Reports (Implementation, Audit, Remediation)
+SERVIQ_PHASE_*_REPORT.md
+
+
+# Python bytecode & packaging
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Environments & secrets (NEVER commit .env or key material)
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+
+# Local runtime state & databases
+var/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Tooling & test caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.log
